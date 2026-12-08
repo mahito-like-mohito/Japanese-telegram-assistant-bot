@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="fa" dir="rtl" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="color-scheme" content="light dark" />
+    <title>دستیار تکالیف</title>
+    <link
+      rel="preload"
+      href="/assets/fonts/estedad-arabic-var.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/assets/styles.css" />
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  </head>
+  <body>
+    <div class="boot" id="boot">
+      <div class="boot__mark" aria-hidden="true"></div>
+      <p class="boot__text" id="boot-text">در حال بارگذاری…</p>
+    </div>
+
+    <div class="shell" id="shell" hidden>
+      <header class="topbar">
+        <div class="topbar__lead">
+          <span class="topbar__eyebrow" id="topbar-eyebrow"></span>
+          <h1 class="topbar__title" id="topbar-title"></h1>
+        </div>
+        <div class="topbar__actions">
+          <button class="pill" id="lang-toggle" type="button" aria-live="polite"></button>
+          <button class="pill pill--icon" id="theme-toggle" type="button">
+            <span class="pill__glyph" id="theme-glyph" aria-hidden="true"></span>
+          </button>
+        </div>
+      </header>
+
+      <div class="netbar" id="netbar" role="status" aria-live="polite" hidden></div>
+
+      <main class="view" id="view" tabindex="-1"></main>
+
+      <nav class="tabbar" id="tabbar" aria-label="ناوبری Mini App"></nav>
+    </div>
+
+    <div class="sheet" id="sheet" hidden>
+      <div class="sheet__scrim" data-sheet-close></div>
+      <section
+        class="sheet__panel"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="sheet-title"
+      >
+        <header class="sheet__head">
+          <h2 class="sheet__title" id="sheet-title"></h2>
+          <button
+            class="sheet__close"
+            id="sheet-close"
+            type="button"
+            data-sheet-close
+            aria-label="بستن"
+          >
+            <span aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" style="width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M6 6l12 12M18 6L6 18"/></svg></span>
+          </button>
+        </header>
+        <div class="sheet__body" id="sheet-body"></div>
+      </section>
+    </div>
+
+    <div class="toasts" id="toasts" aria-live="polite" aria-atomic="false"></div>
+
+    <script type="module" src="/assets/js/main.js"></script>
+  </body>
+</html>

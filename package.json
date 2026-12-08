@@ -1,0 +1,19 @@
+{
+  "name": "telegram-teacher-bot",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Telegram teacher bot — Telegram Serverless (tgcloud) backend plus the Mini App front-end.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-static.mjs",
+    "deploy": "npm run build && tgcloud push",
+    "migrate": "tgcloud migrate",
+    "status": "tgcloud status",
+    "run": "tgcloud run",
+    "test": "node --test tests-js/*.test.js"
+  },
+  "devDependencies": {
+    "@tgcloud/cli": "^0.2.0",
+    "sdk": "file:tools/sdk-mock"
+  }
+}

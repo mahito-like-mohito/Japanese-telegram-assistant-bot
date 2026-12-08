@@ -1,0 +1,13 @@
+{
+  "name": "sdk",
+  "version": "0.0.0-local",
+  "description": "Local stand-in for the Telegram Serverless SDK so the bot can be unit tested offline.",
+  "type": "module",
+  "private": true,
+  "exports": {
+    ".": "./index.js",
+    "./db": "./db.js",
+    "./api": "./api.js",
+    "./fetch": "./fetch.js"
+  }
+}

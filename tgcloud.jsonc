@@ -1,0 +1,17 @@
+{
+  // The build keeps the root page separate from the assets directory
+  "$schema": "./node_modules/@tgcloud/cli/schema/tgcloud.json",
+  "static": {
+    "source": "dist",
+    "spa": true,
+    "headers": [
+      {
+        "path": "/*",
+        "set": {
+          "Referrer-Policy": "no-referrer",
+          "Cache-Control": "no-store"
+        }
+      }
+    ]
+  }
+}
