@@ -9,6 +9,10 @@ The main challenge I faced in this project was the system prompt The model hallu
 The project currently supports English and Persian If you want to use it in another language you will need to add your language to both the Mini App and private chat You will also need to translate and adapt the system prompt accordingly
 The abstract is in Persian while the topic is in Japanese
 
+This is the Telegram bot for this project
+https://t.me/JapaneseAssistant_bot | @JapaneseAssistant_bot
+DM me to request access You can find my Telegram ID in the bot's bio
+
 ## Main features
 
 - Create assignments with start and end dates and an independent timezone for each group
